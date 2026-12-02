@@ -204,17 +204,17 @@ importers:
         version: 4.6.6
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   apps/server:
     dependencies:
@@ -238,17 +238,17 @@ importers:
         version: 4.6.6
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   apps/web:
     dependencies:
@@ -278,20 +278,20 @@ importers:
         version: 4.6.6
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       happy-dom:
         specifier: 20.14.6
         version: 20.14.6
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   apps/worker:
     dependencies:
@@ -318,17 +318,17 @@ importers:
         version: 4.6.6
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   packages/db:
     dependencies:
@@ -349,8 +349,8 @@ importers:
         version: 12.38.0(@opentelemetry/api@1.9.1)
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       '@types/pg':
         specifier: 8.23.1
         version: 8.23.1
@@ -359,28 +359,28 @@ importers:
         version: 0.31.11
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   packages/domain:
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   packages/ebay:
     dependencies:
@@ -389,17 +389,17 @@ importers:
         version: 4.6.6
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   packages/kleinanzeigen:
     dependencies:
@@ -414,17 +414,17 @@ importers:
         version: 4.0.6
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   packages/llm:
     dependencies:
@@ -436,17 +436,17 @@ importers:
         version: 4.6.6
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   packages/logging:
     dependencies:
@@ -455,17 +455,17 @@ importers:
         version: 10.4.0
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   packages/notify:
     dependencies:
@@ -480,77 +480,77 @@ importers:
         version: 4.6.6
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   tools/depcruise-selftest:
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   tools/deploy-selftest:
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   tools/no-product-literals:
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
   tools/sync-design-system:
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 24.19.4
+        version: 24.19.4
       tdd-guard-vitest:
         specifier: 0.2.0
-        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)))
+        version: 0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+        version: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
 
 packages:
 
@@ -1501,8 +1501,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/node@24.19.2':
-    resolution: {integrity: sha512-93d49wCWJkCyN87MxLpNN6KXPCwFw7bVUg79mGUV1OS40JGWwVCr8n61DXCSqz7CV6/VfPkb7xec7uP2M+QHWQ==}
+  '@types/node@24.19.4':
+    resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
 
   '@types/pg@8.23.1':
     resolution: {integrity: sha512-fKVHpikPdg4GKks3JuLEhvwSyvwzF23hnabPy6DD8ljVbC7+6J5dQzdv4arV6jqq57djnMgs1HKBxX4P8aBI3A==}
@@ -3494,13 +3494,13 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/node@24.19.2':
+  '@types/node@24.19.4':
     dependencies:
       undici-types: 7.24.6
 
   '@types/pg@8.23.1':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 24.19.4
       pg-protocol: 1.16.1
       pg-types: 2.2.0
 
@@ -3508,7 +3508,7 @@ snapshots:
 
   '@types/ws@8.18.2':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 24.19.4
 
   '@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@10.12.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.12.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
@@ -3601,14 +3601,14 @@ snapshots:
       '@typescript-eslint/types': 8.71.2
       eslint-visitor-keys: 5.0.1
 
-  '@vitest/mocker@5.0.4(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@vitest/mocker@5.0.4(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.4
       estree-walker: 3.0.3
       magic-string: 1.4.3
     optionalDependencies:
-      vite: 8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)
+      vite: 8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)
 
   '@vitest/spy@5.0.4': {}
 
@@ -3689,7 +3689,7 @@ snapshots:
 
   buffer-image-size@0.6.4:
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 24.19.4
 
   bytes@3.1.2: {}
 
@@ -4121,7 +4121,7 @@ snapshots:
 
   happy-dom@20.14.6:
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 24.19.4
       '@types/whatwg-mimetype': 3.0.2
       '@types/ws': 8.18.2
       buffer-image-size: 0.6.4
@@ -4698,10 +4698,10 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tdd-guard-vitest@0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))):
+  tdd-guard-vitest@0.2.0(supports-color@7.2.0)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))):
     dependencies:
       tdd-guard: 1.7.0(supports-color@7.2.0)
-      vitest: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+      vitest: 5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
     transitivePeerDependencies:
       - '@cfworker/json-schema'
       - supports-color
@@ -4813,7 +4813,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15):
+  vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4821,15 +4821,15 @@ snapshots:
       rolldown: 1.2.14
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.19.2
+      '@types/node': 24.19.4
       esbuild: 0.28.2
       fsevents: 2.3.3
       tsx: 4.23.15
 
-  vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)):
+  vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(happy-dom@20.14.6)(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.0.4(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15))
+      '@vitest/mocker': 5.0.4(vite@8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -4840,11 +4840,11 @@ snapshots:
       tinybench: 6.2.2
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.3.4(@types/node@24.19.2)(esbuild@0.28.2)(tsx@4.23.15)
+      vite: 8.3.4(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
-      '@types/node': 24.19.2
+      '@types/node': 24.19.4
       happy-dom: 20.14.6
     transitivePeerDependencies:
       - msw

@@ -19,7 +19,7 @@
     "pino": "10.4.0"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "tdd-guard-vitest": "0.2.0",
     "typescript": "6.0.3",
     "vitest": "5.0.4"
